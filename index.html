@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso al Curso</title>
+    <style>
+        /* Estilos generales para centrar todo en la pantalla */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('https://i.ibb.co/2387MqZs/fondopagdrive.png'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Tarjeta contenedora */
+   .card {
+            position: relative;
+            z-index: 2;
+            background-color: rgba(253, 251, 247, 0.92); /* Crema suave, estilo páginas de la biblia */
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            border: 2px solid #8c6239; /* Borde color madera/marrón litúrgico */
+        }
+
+h1 {
+            color: #4a3319; /* Marrón oscuro */
+            font-size: 24px;
+            margin-bottom: 12px;
+            font-family: 'Georgia', serif; /* Toque más elegante y clásico */
+        }
+
+        p {
+            color: #5c4731; /* Marrón medio */
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        /* Botón adaptado a los tonos dorados/madera de la imagen */
+        .btn-drive {
+            display: inline-block;
+            background: linear-gradient(135deg, #a07844 0%, #785328 100%); /* Degradado ocre/dorado antiguo */
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 32px;
+            font-size: 17px;
+            font-weight: bold;
+            border-radius: 8px;
+            border: 1px solid #bd9662;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(74, 51, 25, 0.3);
+            letter-spacing: 0.5px;
+        }
+
+        /* Efectos al pasar el mouse (se ilumina un poco, simulando la luz de las velas) */
+        .btn-drive:hover {
+            background: linear-gradient(135deg, #bd9662 0%, #8c6239 100%);
+            box-shadow: 0 6px 18px rgba(74, 51, 25, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Efecto al hacer clic */
+        .btn-drive:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>¡Todo listo para empezar!</h1>
+        <p>Esperamos que este curso sea de bendición para tu vida</p>
+        <p>Haz clic en el botón de abajo para acceder al material de tu curso en Google Drive.</p>
+        
+        <!-- REEMPLAZA EL '#' ENTRE LAS COMILLAS POR TU ENLACE DE DRIVE -->
+        <a href="https://drive.google.com/drive/folders/1OKCQ8D5E2TPBUdY_R6MCZzx0p8PuZ4wx?usp=drive_link" target="_blank" class="btn-drive">Accede a tu curso aquí</a>
+    </div>
+
+</body>
+</html>
